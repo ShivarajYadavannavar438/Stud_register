@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Login Portal | EduTech University</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎓</text></svg>">
+</head>
+<body>
+    <div class="container">
+        <h1>🎓 Student Login Portal</h1>
+        
+        <div id="loginForm" class="auth-form">
+            <h2>Login to Your Account</h2>
+            <form id="studentLogin">
+                <input type="text" id="loginStudentId" placeholder="Student ID" required>
+                <input type="email" id="loginEmail" placeholder="Email Address" required>
+                <button type="submit">Login</button>
+            </form>
+            <p class="auth-switch">Don't have an account? <a href="#" onclick="showSignup()">Sign Up</a></p>
+        </div>
+
+        <div id="signupForm" class="auth-form" style="display: none;">
+            <h2>Create New Account</h2>
+            <form id="studentSignup">
+                <input type="text" id="name" placeholder="Full Name" required>
+                <input type="email" id="email" placeholder="Email Address" required>
+                <input type="text" id="studentId" placeholder="Student ID" required>
+                <button type="submit">Sign Up</button>
+            </form>
+            <p class="auth-switch">Already have an account? <a href="#" onclick="showLogin()">Login</a></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Registration | EduTech University</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🎯 Course Registration Portal</h1>
+        <div class="navigation">
+            <a href="index.html" class="nav-btn">🏠 Home</a>
+            <a href="courses.html" class="nav-btn">📚 Register Courses</a>
+            <a href="registered.html" class="nav-btn">📋 View Registered</a>
+        </div>
+        
+        <div id="courseRegistration" class="course-registration">
+            <div class="student-info-card">
+                <h3 id="selectedStudentName"></h3>
+                <p id="selectedStudentDetails"></p>
+            </div>
+
+            <div class="branches-section">
+                <h2>🌿 Select Engineering Branch</h2>
+                <select id="branchSelect">
+                    <option value="">Choose Branch</option>
+                    <option value="Computer Engineering">Computer Engineering</option>
+                    <option value="Mechanical Engineering">Mechanical Engineering</option>
+                    <option value="Electrical Engineering">Electrical Engineering</option>
+                    <option value="Civil Engineering">Civil Engineering</option>
+                </select>
+            </div>
+
+            <div id="coursesSection" class="courses-grid" style="display: none;">
+                <h2>📚 Available Courses</h2>
+                <div id="courseCards" class="course-cards"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="courses.js"></script>
+</body>
+</html>
